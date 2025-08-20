@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baby Shower – Confirmación de Regalos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">🎀 Baby Shower</div>
+      <h1>¡Estás invitad@!</h1>
+      <p class="subtitle">Celebremos la llegada de nuestro bebé. Elige un regalo para llevar 💝</p>
+
+        <div id="welcomeScreen" style="position:fixed; inset:0; background:white; z-index:100; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px;">
+    <img src="logo/ciguena (1).png" alt="Logotipo" style="max-width:180px; margin-bottom:20px;">
+    <h2 style="font-size:24px; margin-bottom:10px;">¡Bienvenid@ al Baby Shower!</h2>
+    <p style="font-size:16px; color:#555; margin-bottom:20px;">Gracias por acompañarnos a celebrar 🍼</p>
+    <button id="enterBtn" class="button">Entrar</button>
+</div>
+    </header>
+
+    <section class="card">
+      <div class="controls">
+        <input id="nameInput" class="input" type="text" placeholder="Tu nombre (para reservar un regalo)"/>
+        <button id="shuffleBtn" class="button" type="button" title="Reordenar al azar">🔀 Reordenar</button>
+      </div>
+      <p class="pill-info" style="margin:10px 2px 0">Consejo: escribe tu nombre y toca “Elegir” en el regalo que quieras reservar. Aparecerá tachado y con tu nombre.</p>
+      <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:10px;">
+      <button id="addGiftBtn" class="button">➕ Agregar regalo</button>
+      <button id="shareBtn" class="button">🔗 Compartir link</button>
+</div>
+
+    </section>
+
+    <section id="giftList" class="grid" aria-live="polite"></section>
+
+    <footer>
+      <div style="height:1px; background:linear-gradient(90deg, transparent, #e2e8f0, transparent); margin:10px 0 14px"></div>
+      <p> • Dress code: pastel vibes 💫</p>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
